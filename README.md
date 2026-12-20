@@ -40,7 +40,7 @@ Applying the Tunnel+ metric to MLB data proved that deception directly correlate
 ### Player Archetypes
 The model successfully identifies different pitching strategies:
 * **Elite Power Tunnelers:** Zack Wheeler, Jacob deGrom, Sandy Alcantara. 
-* **Low-Velocity Deception:** Tyler Rogers (Submarine) and Bailey Ober, who use elite tunneling to generate immense value despite bottom-percentile fastball velocity.
+* **Low-Velocity Deception:** Tyler Rogers and Bailey Ober, who use elite tunneling to generate immense value despite bottom-percentile fastball velocity.
 * **The "Anti-Tunneler":** Max Fried, who grades out poorly in tunneling (Tunnel+ 85) due to reliance on distinct pitch shapes and eye-level disruption rather than trajectory mirroring.
 * **Full Tunnel+ Leaderboard available in full blog post**
 
