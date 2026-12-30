@@ -74,5 +74,5 @@ All project files are housed in the main branch for direct GitHub Pages renderin
 ├── sample_2024_2025_data.csv              # Abridged version of full dataset of Statcast data for Every Pitch of 2024 and 2025 MLB seasons
 ├── savant_data.csv                        # Stacsta Data for first week of 2026 MLB Seasons
 ├── rapsodo_data.csv                       # College bullpen tracking dataset 
-├── wheeler_overlay.mp4                    # (and other .mp4 files) Pitch tunneling overalys made through Savant_Pitch_Overlayer_(Final).ipynb
+├── wheeler_overlay.mp4                    # (and other .mp4 files) Pitch tunneling overalys made through Pitch_Overlayer.ipynb
 └── README.md                              # Project overview
